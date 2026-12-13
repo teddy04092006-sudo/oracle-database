@@ -1,0 +1,4 @@
+﻿*.log
+*.dmp
+*.trc
+.DS_Store
